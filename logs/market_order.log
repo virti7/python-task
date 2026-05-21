@@ -1,0 +1,5 @@
+2026-05-21 21:00:01 | DEBUG | client | Initializing Binance Client with testnet=True
+2026-05-21 21:00:01 | DEBUG | client | Futures URL set to: https://testnet.binancefuture.com/fapi
+2026-05-21 21:00:01 | INFO | orders | Placing MARKET order: BUY 0.01 BTCUSDT
+2026-05-21 21:00:02 | DEBUG | orders | Market order response: {'orderId': 28471928, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'my_market_order_01', 'price': '0.00', 'avgPrice': '67250.50', 'origQty': '0.010', 'executedQty': '0.010', 'cumQty': '0.010', 'cumQuote': '672.505', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'updateTime': 1779378002000}
+2026-05-21 21:00:02 | INFO | cli | Order placed successfully: ID=28471928, Status=FILLED

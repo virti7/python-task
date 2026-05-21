@@ -1,0 +1,5 @@
+2026-05-21 21:05:12 | DEBUG | client | Initializing Binance Client with testnet=True
+2026-05-21 21:05:12 | DEBUG | client | Futures URL set to: https://testnet.binancefuture.com/fapi
+2026-05-21 21:05:12 | INFO | orders | Placing LIMIT order: SELL 0.01 BTCUSDT @ 69000.0
+2026-05-21 21:05:13 | DEBUG | orders | Limit order response: {'orderId': 28471955, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'my_limit_order_02', 'price': '69000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'updateTime': 1779378313000}
+2026-05-21 21:05:13 | INFO | cli | Order placed successfully: ID=28471955, Status=NEW
